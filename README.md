@@ -72,6 +72,7 @@ check out my strawpage!!
 <img width="150" height="20" alt="word" src="https://gorg97-blinkie-stamp-collection.neocities.org/blinkies/happy%20birthday!!!%20blank.gif" />
 <img width="150" height="20" alt="word" src="https://gorg97-blinkie-stamp-collection.neocities.org/blinkies/Happy%20Birthday%20To%20YOU!.gif" />
 <img width="150" height="20" alt="word" src="https://gorg97-blinkie-stamp-collection.neocities.org/blinkies/blinkies_cafe%20turns%201yo!!%20blank.gif" />
+<img width="150" height="20" alt="word" src="https://gorg97-blinkie-stamp-collection.neocities.org/blinkies/I%20love%20the%2060's.gif" />
 
 <img width="99" height="56" alt="stmap" src="https://gorg97-blinkie-stamp-collection.neocities.org/stamps/177.png" /> <img width="99" height="56" alt="stmap" src="https://gorg97-blinkie-stamp-collection.neocities.org/stamps/5dc81fab-d0d6-476b-ae76-f4c3b4bcdd1a.png" />
 <img width="99" height="56" alt="stmap" src="https://gorg97-blinkie-stamp-collection.neocities.org/stamps/630031103-0564bc28-a3ee-4624-97a3-12587f1ba046.png" />
